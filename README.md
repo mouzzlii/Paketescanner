@@ -6,8 +6,9 @@ Dieses Repository enthält einen frühen Kotlin-/Compose-Paketscanner-Prototyp. 
 
 ## Verbindliche TRAKUNA-Quellen
 
-- **Aktive Android-App:** [mouzzlii/Fuck – TRAKUNA](https://github.com/mouzzlii/Fuck)
-- **Kanonische Integrationsarchitektur und Carrier-Verträge:** [mouzzlii/multi-carrier-gateway](https://github.com/mouzzlii/multi-carrier-gateway)
+- **Aktive TRAKUNA-2.0-Entwicklung:** [mouzzlii/Pakete-Scanner](https://github.com/mouzzlii/Pakete-Scanner), aktuelle Draft-Kette [PR #36](https://github.com/mouzzlii/Pakete-Scanner/pull/36) → [PR #38](https://github.com/mouzzlii/Pakete-Scanner/pull/38); TEST ONLY, nicht gemergt.
+- **Frühere TRAKUNA-1.x-Referenz:** [mouzzlii/Fuck](https://github.com/mouzzlii/Fuck).
+- **Kanonische Integrationsarchitektur und Carrier-Verträge:** [mouzzlii/multi-carrier-gateway](https://github.com/mouzzlii/multi-carrier-gateway).
 
 Neue Scanner-, Paketshop-, Rollen-, Einstellungs- und Druckfunktionen werden ausschließlich in TRAKUNA entwickelt. Carrier-Profile, Adapterverträge und Integrationsfreigaben werden ausschließlich im Gateway gepflegt.
 
